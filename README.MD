@@ -86,3 +86,24 @@ Run backend:
 1: cd frontend
 2: npm install
 3: npm run dev
+
+📡 API Endpoints
+Auth
+
+POST /auth/register
+
+POST /auth/login
+
+Products
+
+GET /products
+
+GET /products/:id
+
+POST /products (Protected)
+
+PUT /products/:id (Protected)
+
+DELETE /products/:id (Protected)
+
+POST /products/:id/favorite (Protected)
