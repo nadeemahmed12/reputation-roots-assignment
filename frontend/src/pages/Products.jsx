@@ -9,6 +9,8 @@ function Products() {
   const [debouncedSearch, setDebouncedSearch] = useState(search);
 
   const navigate = useNavigate();
+  const API = "https://reputation-roots-assignment.onrender.com";
+
 
   // Decode token once
   const token = localStorage.getItem("token");
@@ -31,7 +33,7 @@ function Products() {
 
   const fetchProducts = async () => {
     const res = await axios.get(
-      `http://localhost:3000/products?search=${debouncedSearch}&page=${page}&limit=5`
+      `${API}/products?search=${debouncedSearch}&page=${page}&limit=5`
     );
     setProducts(res.data.products || res.data);
   };
@@ -46,7 +48,7 @@ function Products() {
 
     try {
       await axios.post(
-        `http://localhost:3000/products/${id}/favorite`,
+        `${API}/products/${id}/favorite`,
         {},
         {
           headers: {

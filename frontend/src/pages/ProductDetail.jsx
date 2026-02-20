@@ -7,7 +7,8 @@ function ProductDetail() {
   const { id } = useParams();
   const [product, setProduct] = useState(null);
   const navigate = useNavigate();
-  
+  const API = "https://reputation-roots-assignment.onrender.com";
+
 
   useEffect(() => {
     fetchProduct();
@@ -15,7 +16,7 @@ function ProductDetail() {
 
   const fetchProduct = async () => {
     const res = await axios.get(
-      `http://localhost:3000/products/${id}`
+      `${API}/products/${id}`
     );
     setProduct(res.data);
   };

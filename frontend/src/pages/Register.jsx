@@ -7,10 +7,12 @@ function Register() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
+  const API = "https://reputation-roots-assignment.onrender.com";
+
 
   const handleRegister = async () => {
     try {
-      const res = await axios.post("http://localhost:3000/auth/register", {
+      const res = await axios.post(`${API}/auth/register`, {
         name,
         email,
         password,

@@ -7,9 +7,12 @@ function Login() {
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
 
+  const API = "https://reputation-roots-assignment.onrender.com";
+
+
   const handleLogin = async () => {
     try {
-      const res = await axios.post("http://localhost:3000/auth/login", {
+      const res = await axios.post(`${API}/auth/login`, {
         email,
         password,
       });
