@@ -64,6 +64,25 @@ Backend API: [Add Render Link Here]
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone <your-repo-link>
-cd micro-marketplace
+git clone https://github.com/nadeemahmed12/reputation-roots-assignment
+cd reputation-roots-assignment
 
+
+2️⃣ Backend Setup
+Go to backend folder:
+cd backend
+npm install
+
+Create a .env file:
+MONGO_URI=mongodb+srv://YOUR_DB_USER:YOUR_DB_PASSWORD@cluster0.mongodb.net/micro-market-place?retryWrites=true&w=majority
+JWT_SECRET=yourSecretKey
+PORT=3000
+
+Run backend:
+1: node server.js
+2: nodemon server.js
+
+3️⃣ Frontend Setup
+1: cd frontend
+2: npm install
+3: npm run dev
