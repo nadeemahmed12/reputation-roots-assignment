@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+input {
+  padding: 6px;
+  margin-right: 5px;
+}
+.heart-btn {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.heart-btn.active {
+  animation: pop 0.3s ease;
+  color: red;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
